@@ -1,0 +1,13 @@
+node -v
+npm -v
+
+mkdir metadata-analyzer
+cd metadata-analyzer
+
+npm init -y
+npm install express multer pdf-parse exif-parser officeparser
+express → API server
+multer → file upload handling
+pdf-parse → PDF metadata
+exif-parser → image EXIF metadata
+officeparser → DOCX metadata
